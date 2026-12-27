@@ -101,7 +101,6 @@ bdist_msi_options = {
     "install_icon": icon_file,
     "summary_data": {
         "author": AUTHOR,
-        "subject": "Fingerprint identity bench",
         "comments": DESCRIPTION,
         "keywords": "fingerprint;privacy;qa;testing;nullprint",
     },
