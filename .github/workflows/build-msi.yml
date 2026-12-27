@@ -40,9 +40,8 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: NULLPRINT-MSI
-          path: build/MSI/*.msi
+          path: dist/*.msi
           if-no-files-found: error
-
   release:
     # only runs when you push a tag like v1.0.0
     if: startsWith(github.ref, 'refs/tags/v')
