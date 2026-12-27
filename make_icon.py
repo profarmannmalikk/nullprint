@@ -85,7 +85,7 @@ def main():
     ico = to_ico(png)
     out = Path(__file__).parent / "NULLPRINT.ico"
     out.write_bytes(ico)
-    print(f"icon written → {out}  ({len(ico)} bytes)")
+    print(f"icon written -> {out}  ({len(ico)} bytes)")
 
 
 if __name__ == "__main__":
